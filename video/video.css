@@ -1,0 +1,26 @@
+@import "@fontsource-variable/nunito";
+@import "@fontsource-variable/jetbrains-mono";
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1920px;overflow:hidden;background:#000;position:relative;font-family:"Nunito Variable"}
+canvas{position:absolute;inset:0;width:1080px;height:1920px}
+.shade{position:absolute;inset:0 0 auto;height:640px;background:linear-gradient(#04081acc,#04081a00)}
+.title{position:absolute;left:60px;right:60px;top:196px;text-align:center;color:#fff;font-weight:900;font-size:112px;line-height:1.02;letter-spacing:-3px;text-shadow:0 6px 30px #02061499}
+.title b{color:#ffc94d;font-weight:900}
+.title span{display:inline-block;white-space:pre}
+.title small{display:block;font-size:46px;font-weight:800;letter-spacing:-.5px;margin-top:20px;color:#dfe8ff}
+.card{position:absolute;left:44px;width:992px;top:1062px;height:566px;border-radius:30px;background:#0b1020f2;border:2px solid #2b3a66;box-shadow:0 30px 90px #000a;overflow:hidden;font-family:"JetBrains Mono Variable";color:#d8e1ff}
+.bar{height:62px;display:flex;align-items:center;gap:0;background:#0f1730;font-size:23px;color:#6f7fae;padding-left:12px}
+.tab{height:62px;padding:16px 22px 0;border-bottom:4px solid transparent}
+.tab.on{color:#fff;background:#0b1020;border-color:#5b9bff}
+.code{position:absolute;inset:62px 0 0;overflow:hidden}
+.lines{position:absolute;left:0;right:0;top:14px;font-size:24.6px;line-height:39px;font-weight:500}
+.line{display:flex;height:39px;white-space:pre}
+.no{width:66px;padding-right:20px;text-align:right;color:#3d4b78}
+.line.now{background:#17213f}
+.caret{display:inline-block;width:3px;height:31px;background:#ffc94d;vertical-align:-6px}
+.k{color:#ff7b9c}.s{color:#ffd580}.n{color:#ffa565}.f{color:#77b8ff}.c{color:#6c7db0;font-style:italic}.t{color:#7fe0c3}.p{color:#93a3d4}
+.term{position:absolute;inset:62px 0 0;padding:46px 44px;font-size:50px;font-weight:600}
+.term i{font-style:normal;color:#7fe0c3}
+.term .caret{width:5px;height:56px;vertical-align:-10px}
+.key{position:absolute;right:50px;bottom:48px;width:330px;height:150px;border-radius:26px;background:#141d3a;border:2px solid #3a4c84;color:#fff;font:800 42px "Nunito Variable";display:flex;align-items:center;justify-content:center;gap:16px}
+.flash{position:absolute;inset:0;background:#fff8ea}

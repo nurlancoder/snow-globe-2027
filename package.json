@@ -1,0 +1,22 @@
+{
+  "name": "qar-kuresi-2027",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "2026-dan 2027-yə: three.js ilə yazılmış 3D qar kürəsi",
+  "scripts": {
+    "start": "node build.mjs && esbuild --servedir=.",
+    "2027": "npm start",
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/jetbrains-mono": "^6.0.0",
+    "@fontsource-variable/nunito": "^6.0.0",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.1"
+  },
+  "license": "MIT"
+}

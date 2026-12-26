@@ -1,0 +1,9 @@
+@import "@fontsource-variable/nunito";
+* { margin: 0; box-sizing: border-box; }
+html, body { height: 100%; background: #04060f; overflow: hidden; }
+canvas { display: block; width: 100vw; height: 100vh; cursor: pointer; }
+.fade { position: fixed; inset: 0; background: #04060f; pointer-events: none; }
+.hint {
+  position: fixed; left: 50%; bottom: max(20px, env(safe-area-inset-bottom)); translate: -50% 0;
+  font: 700 15px "Nunito Variable", sans-serif; color: #dfe6ff; opacity: .72; white-space: nowrap; pointer-events: none;
+}
