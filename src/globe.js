@@ -101,7 +101,7 @@ function createBase() {
   }
   const plaque = new THREE.Mesh(
     new THREE.CylinderGeometry(.952, .952, .2, 64, 1, true, -.42, .84),
-    new THREE.MeshPhysicalMaterial({ color: '#ffd382', metalness: .65, roughness: .42, envMapIntensity: 2, map: plaqueTexture('nurlan.mmdli') }));
+    new THREE.MeshPhysicalMaterial({ color: '#ffd382', metalness: .65, roughness: .42, envMapIntensity: 2, map: plaqueTexture('nurlantechlife') }));
   plaque.position.y = -1.0;
   base.add(plaque);
   return base;
